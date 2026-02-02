@@ -1,0 +1,13 @@
+<resources>
+    <string name="affirmationcard">AffirmationCard</string>
+    <string name="affirmation1">I am strong</string>
+    <string name="affirmation2">I believe in myself</string>
+    <string name="affirmation3">I grow every day</string>
+    <string name="affirmation4">I am capable</string>
+    <string name="affirmation5">I am worthy</string>
+    <string name="affirmation6">I choose happiness</string>
+    <string name="affirmation7">I am confident</string>
+    <string name="affirmation8">I embrace challenges</string>
+    <string name="affirmation9">I am grateful</string>
+    <string name="affirmation10">I am positive</string>
+</resources>
